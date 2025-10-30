@@ -1,1 +1,1 @@
-Go to [main page](https://github.com/fastrack0770/ros2-educating) to get the information about this project
+Go to the [main page](https://github.com/fastrack0770/ros2-educating) to get the information about this project
